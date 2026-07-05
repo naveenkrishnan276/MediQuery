@@ -1,0 +1,4446 @@
+{
+  "patients": [
+    {
+      "patient_id": "PID00001",
+      "name": "Eve Thomas",
+      "age": 79,
+      "gender": "Female",
+      "blood_group": "B+",
+      "address": "3386 Oak Ave, Springfield",
+      "contact": {
+        "phone": "864-848-5441",
+        "email": "eve.thomas@example.com"
+      },
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-05-22"
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": "Once daily",
+          "start_date": "2021-04-05"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-04-07",
+          "doctor": "Dr. Ghosh",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-12-12",
+          "doctor": "Dr. Evans",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-07-17",
+          "doctor": "Dr. Adams",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-04-14",
+          "doctor": "Dr. Ghosh",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-05-21",
+          "doctor": "Dr. Evans",
+          "reason": "Headache"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00002",
+      "name": "Trent Davis",
+      "age": 74,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "285 Maple Dr, Centerville",
+      "contact": {
+        "phone": "623-556-5788",
+        "email": "trent.davis@example.com"
+      },
+      "visits": [
+        {
+          "date": "2023-12-15",
+          "doctor": "Dr. Ghosh",
+          "reason": "Diabetes screening"
+        },
+        {
+          "date": "2022-09-16",
+          "doctor": "Dr. Smith",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-03-23",
+          "doctor": "Dr. Clark",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-03-01",
+          "doctor": "Dr. Ghosh",
+          "reason": "Diabetes screening"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "187",
+          "date": "2023-02-10"
+        },
+        {
+          "test_name": "CBC",
+          "value": "126",
+          "date": "2023-03-22"
+        }
+      ],
+      "conditions": [
+        "Anxiety",
+        "Hypertension",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00003",
+      "name": "Eve Anderson",
+      "age": 18,
+      "gender": "Other",
+      "blood_group": "AB+",
+      "address": "7162 Maple Dr, Centerville",
+      "contact": {
+        "phone": "607-270-8382",
+        "email": "eve.anderson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "20mg",
+          "frequency": "Once daily",
+          "start_date": "2023-06-07"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "10mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-08-21"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2021-10-01"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-12-01",
+          "doctor": "Dr. Davis",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-08-14",
+          "doctor": "Dr. Ghosh",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-01-01",
+          "doctor": "Dr. Evans",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-09-29",
+          "doctor": "Dr. Davis",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "5.5",
+          "date": "2023-12-13"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "142",
+          "date": "2023-12-16"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "111",
+          "date": "2023-01-20"
+        }
+      ],
+      "allergies": [
+        "Sulfa drugs",
+        "Dairy",
+        {
+          "allergen": "Dairy",
+          "severity": "Mild"
+        }
+      ],
+      "conditions": [
+        "Hypertension",
+        "Depression"
+      ]
+    },
+    {
+      "patient_id": "PID00004",
+      "name": "Sybil Thomas",
+      "age": 51,
+      "gender": "Male",
+      "blood_group": "B+",
+      "address": "8535 Main St, Centerville",
+      "contact": {
+        "phone": "350-405-4398",
+        "email": "sybil.thomas@example.com"
+      },
+      "medications": [
+        {
+          "name": "Losartan",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-08-12"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-03-14",
+          "doctor": "Dr. Adams",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-08-23",
+          "doctor": "Dr. Baker",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-10-29",
+          "doctor": "Dr. Davis",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2023-04-15",
+          "doctor": "Dr. Clark",
+          "reason": "Follow-up"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "30",
+          "date": "2023-08-25"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "6.5",
+          "date": "2023-01-09"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Sulfa drugs",
+          "severity": "Mild"
+        },
+        "Pollen",
+        {
+          "allergen": "Dairy",
+          "severity": "Moderate"
+        }
+      ],
+      "conditions": [
+        "Asthma",
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00005",
+      "name": "Victor Brown",
+      "age": 25,
+      "gender": "Other",
+      "blood_group": "AB-",
+      "address": "7199 Pine Ln, Georgetown",
+      "contact": {
+        "phone": "291-356-2238",
+        "email": "victor.brown@example.com"
+      },
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2021-11-22"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-05-15",
+          "doctor": "Dr. Ghosh",
+          "reason": "Headache"
+        },
+        {
+          "date": "2022-09-15",
+          "doctor": "Dr. Frank",
+          "reason": "Diabetes screening"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "53",
+          "date": "2023-10-18"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "9.7",
+          "date": "2023-09-21"
+        },
+        {
+          "test_name": "Thyroid Panel",
+          "value": "22",
+          "date": "2023-10-14"
+        }
+      ],
+      "conditions": [
+        "Type 2 Diabetes",
+        "Migraine",
+        "Osteoarthritis",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00006",
+      "name": "Ivan Jackson",
+      "age": 80,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "3758 Cedar Ct, Georgetown",
+      "contact": {
+        "phone": "639-297-5497",
+        "email": "ivan.jackson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": "As needed",
+          "start_date": "2023-07-06"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2020-05-09"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "200mg",
+          "frequency": "Once daily",
+          "start_date": "2022-08-19"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "start_date": "2019-04-25"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-11-07",
+          "doctor": "Dr. Baker",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2022-05-26",
+          "doctor": "Dr. Baker",
+          "reason": "Follow-up"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "136",
+          "date": "2023-07-25"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "151",
+          "date": "2023-06-20"
+        },
+        {
+          "test_name": "CBC",
+          "value": "168",
+          "date": "2023-11-15"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "Mild"
+        },
+        "Peanuts",
+        "Sulfa drugs"
+      ],
+      "conditions": [
+        "Migraine",
+        "Anxiety",
+        "Depression"
+      ]
+    },
+    {
+      "patient_id": "PID00007",
+      "name": "Ivan Martin",
+      "age": 52,
+      "gender": "Male",
+      "blood_group": "A+",
+      "address": "3041 Pine Ln, Springfield",
+      "contact": {
+        "phone": "878-294-8734",
+        "email": "ivan.martin@example.com"
+      },
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-01-01"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": "Once daily",
+          "start_date": "2021-09-22"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-01-17"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": "Once daily",
+          "start_date": "2020-10-06"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-12-23",
+          "doctor": "Dr. Ghosh",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "5.1",
+          "date": "2023-11-03"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "52",
+          "date": "2023-08-27"
+        }
+      ],
+      "allergies": [
+        "Peanuts",
+        "Sulfa drugs"
+      ],
+      "conditions": [
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00008",
+      "name": "Walter Doe",
+      "age": 75,
+      "gender": "Male",
+      "blood_group": "A+",
+      "address": "3883 Maple Dr, Georgetown",
+      "contact": {
+        "phone": "280-890-2471",
+        "email": "walter.doe@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-07-08"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "20mg",
+          "frequency": "Once daily",
+          "start_date": "2022-06-05"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "20mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2019-05-02"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-05-21",
+          "doctor": "Dr. Clark",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-03-26",
+          "doctor": "Dr. Baker",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-01-25",
+          "doctor": "Dr. Ghosh",
+          "reason": "Headache"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "31",
+          "date": "2023-10-02"
+        }
+      ],
+      "conditions": [
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00009",
+      "name": "Ivan Miller",
+      "age": 32,
+      "gender": "Other",
+      "blood_group": "AB+",
+      "address": "5941 Pine Ln, Centerville",
+      "contact": {
+        "phone": "577-960-1099",
+        "email": "ivan.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Losartan",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2023-09-01"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "20mg",
+          "frequency": "As needed",
+          "start_date": "2019-03-19"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Vitamin D",
+          "value": "186",
+          "date": "2023-01-27"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "8.3",
+          "date": "2023-07-21"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "76",
+          "date": "2023-09-24"
+        }
+      ],
+      "allergies": [
+        "Penicillin",
+        {
+          "allergen": "Aspirin",
+          "severity": "Moderate"
+        },
+        {
+          "allergen": "Pollen",
+          "severity": "Severe"
+        }
+      ],
+      "conditions": [
+        "Type 2 Diabetes",
+        "Hyperlipidemia",
+        "Asthma",
+        "Depression"
+      ]
+    },
+    {
+      "patient_id": "PID00010",
+      "name": "Charlie Harris",
+      "age": 90,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "3727 Main St, Springfield",
+      "contact": {
+        "phone": "832-967-8387",
+        "email": "charlie.harris@example.com"
+      },
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2023-10-10"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-11-29"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "10mg",
+          "frequency": "As needed",
+          "start_date": "2021-04-06"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-03-06",
+          "doctor": "Dr. Baker",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-04-12",
+          "doctor": "Dr. Adams",
+          "reason": "Fever and cough"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "187",
+          "date": "2023-11-16"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "168",
+          "date": "2023-03-23"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "4.4",
+          "date": "2023-03-26"
+        }
+      ],
+      "allergies": [
+        "Peanuts",
+        {
+          "allergen": "Dust mites",
+          "severity": "Severe"
+        },
+        "Dust mites"
+      ],
+      "conditions": [
+        "Depression",
+        "Anxiety"
+      ]
+    },
+    {
+      "patient_id": "PID00011",
+      "name": "Frank Anderson",
+      "age": 40,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "9134 Maple Dr, Springfield",
+      "contact": {
+        "phone": "932-890-1368",
+        "email": "frank.anderson@example.com"
+      },
+      "allergies": [
+        "Penicillin",
+        "Sulfa drugs"
+      ],
+      "conditions": [
+        "Asthma",
+        "Hypertension",
+        "Anxiety"
+      ]
+    },
+    {
+      "patient_id": "PID00012",
+      "name": "John Johnson",
+      "age": 62,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "3601 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "881-865-8905",
+        "email": "john.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "20mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2018-04-28"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-06-24",
+          "doctor": "Dr. Clark",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-11-07",
+          "doctor": "Dr. Ghosh",
+          "reason": "Follow-up"
+        }
+      ],
+      "allergies": [
+        "Pollen",
+        {
+          "allergen": "Peanuts",
+          "severity": "Severe"
+        }
+      ],
+      "conditions": [
+        "Hypertension",
+        "Hypothyroidism",
+        "Osteoarthritis",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00013",
+      "name": "Jane Wilson",
+      "age": 75,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "4434 Cedar Ct, Georgetown",
+      "contact": {
+        "phone": "224-919-1206",
+        "email": "jane.wilson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2021-05-14"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2022-12-05"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-04-09",
+          "doctor": "Dr. Adams",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-07-10",
+          "doctor": "Dr. Davis",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-04-28",
+          "doctor": "Dr. Baker",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-08-17",
+          "doctor": "Dr. Davis",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-03-16",
+          "doctor": "Dr. Davis",
+          "reason": "Back pain"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "79",
+          "date": "2023-06-01"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "142",
+          "date": "2023-06-23"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Pollen",
+          "severity": "Severe"
+        },
+        {
+          "allergen": "Latex",
+          "severity": "Severe"
+        }
+      ],
+      "conditions": [
+        "Osteoarthritis",
+        "Depression",
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00014",
+      "name": "Victor Smith",
+      "age": 90,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "9221 Maple Dr, Springfield",
+      "contact": {
+        "phone": "711-726-9191",
+        "email": "victor.smith@example.com"
+      },
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2023-12-02"
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-11-21"
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2020-05-29"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": "As needed",
+          "start_date": "2023-09-07"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-09-09",
+          "doctor": "Dr. Baker",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Penicillin",
+          "severity": "Mild"
+        },
+        {
+          "allergen": "Penicillin",
+          "severity": "Mild"
+        },
+        "Sulfa drugs"
+      ],
+      "conditions": [
+        "Hypertension",
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00015",
+      "name": "Peggy Brown",
+      "age": 53,
+      "gender": "Male",
+      "blood_group": "O-",
+      "address": "9996 Pine Ln, Centerville",
+      "contact": {
+        "phone": "766-353-4846",
+        "email": "peggy.brown@example.com"
+      },
+      "visits": [
+        {
+          "date": "2022-09-19",
+          "doctor": "Dr. Smith",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-06-23",
+          "doctor": "Dr. Clark",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2022-03-30",
+          "doctor": "Dr. Adams",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-08-06",
+          "doctor": "Dr. Evans",
+          "reason": "Routine checkup"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Latex",
+          "severity": "Moderate"
+        },
+        "Aspirin"
+      ],
+      "conditions": [
+        "Asthma",
+        "Osteoarthritis"
+      ]
+    },
+    {
+      "patient_id": "PID00016",
+      "name": "Bob Wilson",
+      "age": 28,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "5626 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "349-507-3468",
+        "email": "bob.wilson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "20mg",
+          "frequency": "Once daily",
+          "start_date": "2021-09-02"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2021-01-15"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10mg",
+          "frequency": "As needed",
+          "start_date": "2019-11-02"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-09-20",
+          "doctor": "Dr. Adams",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-10-18",
+          "doctor": "Dr. Smith",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-08-22",
+          "doctor": "Dr. Ghosh",
+          "reason": "Routine checkup"
+        }
+      ],
+      "allergies": [
+        "Pollen",
+        "Peanuts",
+        "Latex"
+      ],
+      "conditions": [
+        "Hyperlipidemia",
+        "Anxiety"
+      ]
+    },
+    {
+      "patient_id": "PID00017",
+      "name": "Sybil Anderson",
+      "age": 76,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "6345 Maple Dr, Centerville",
+      "contact": {
+        "phone": "224-870-6709",
+        "email": "sybil.anderson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2019-03-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "170",
+          "date": "2023-06-22"
+        },
+        {
+          "test_name": "CBC",
+          "value": "164",
+          "date": "2023-01-30"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "195",
+          "date": "2023-03-13"
+        }
+      ],
+      "allergies": [
+        "Dust mites",
+        {
+          "allergen": "Sulfa drugs",
+          "severity": "Moderate"
+        }
+      ],
+      "conditions": [
+        "Depression",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00018",
+      "name": "Ivan White",
+      "age": 35,
+      "gender": "Female",
+      "blood_group": "B-",
+      "address": "3558 Maple Dr, Riverside",
+      "contact": {
+        "phone": "290-342-9367",
+        "email": "ivan.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": "As needed",
+          "start_date": "2018-09-28"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2021-02-13"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-05-19"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Urinalysis",
+          "value": "94",
+          "date": "2023-03-04"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Pollen",
+          "severity": "Mild"
+        },
+        {
+          "allergen": "Dairy",
+          "severity": "Severe"
+        }
+      ],
+      "conditions": [
+        "Hyperlipidemia",
+        "Asthma",
+        "Type 2 Diabetes",
+        "Anxiety"
+      ]
+    },
+    {
+      "patient_id": "PID00019",
+      "name": "Alice Davis",
+      "age": 53,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "1635 Maple Dr, Riverside",
+      "contact": {
+        "phone": "297-300-9185",
+        "email": "alice.davis@example.com"
+      },
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-11-22"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-09-27",
+          "doctor": "Dr. Evans",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-04-14",
+          "doctor": "Dr. Davis",
+          "reason": "Diabetes screening"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "CBC",
+          "value": "181",
+          "date": "2023-10-07"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "39",
+          "date": "2023-02-24"
+        }
+      ],
+      "allergies": [
+        "Latex",
+        "Peanuts",
+        {
+          "allergen": "Penicillin",
+          "severity": "Mild"
+        }
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00020",
+      "name": "Grace Miller",
+      "age": 74,
+      "gender": "Male",
+      "blood_group": "O-",
+      "address": "519 Main St, Springfield",
+      "contact": {
+        "phone": "792-742-7912",
+        "email": "grace.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-06-16"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2018-08-10"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "start_date": "2022-04-26"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-06-28",
+          "doctor": "Dr. Evans",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-12-05",
+          "doctor": "Dr. Frank",
+          "reason": "Diabetes screening"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Penicillin",
+          "severity": "Moderate"
+        }
+      ],
+      "conditions": [
+        "Hypertension",
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00021",
+      "name": "Trent Brown",
+      "age": 38,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "2049 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "421-878-5518",
+        "email": "trent.brown@example.com"
+      },
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-07-19"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "20mg",
+          "frequency": "As needed",
+          "start_date": "2019-07-04"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-04-02",
+          "doctor": "Dr. Baker",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-01-26",
+          "doctor": "Dr. Clark",
+          "reason": "Diabetes screening"
+        },
+        {
+          "date": "2022-08-08",
+          "doctor": "Dr. Clark",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-03-21",
+          "doctor": "Dr. Ghosh",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2023-02-02",
+          "doctor": "Dr. Adams",
+          "reason": "Routine checkup"
+        }
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Asthma",
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00022",
+      "name": "Trent Doe",
+      "age": 85,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "6249 Maple Dr, Centerville",
+      "contact": {
+        "phone": "951-520-8912",
+        "email": "trent.doe@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-05-19"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2019-07-29"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2021-01-28"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-01-03",
+          "doctor": "Dr. Frank",
+          "reason": "Headache"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "118",
+          "date": "2023-11-01"
+        },
+        {
+          "test_name": "CBC",
+          "value": "57",
+          "date": "2023-10-13"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Aspirin",
+          "severity": "Mild"
+        }
+      ],
+      "conditions": [
+        "Hyperlipidemia",
+        "Hypertension",
+        "Hypothyroidism",
+        "Anxiety"
+      ]
+    },
+    {
+      "patient_id": "PID00023",
+      "name": "Trent White",
+      "age": 37,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "1397 Cedar Ct, Riverside",
+      "contact": {
+        "phone": "717-631-1801",
+        "email": "trent.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Losartan",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2023-01-10"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-05-29",
+          "doctor": "Dr. Ghosh",
+          "reason": "Headache"
+        },
+        {
+          "date": "2022-03-19",
+          "doctor": "Dr. Clark",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-10-03",
+          "doctor": "Dr. Smith",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-10-17",
+          "doctor": "Dr. Frank",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-05-10",
+          "doctor": "Dr. Evans",
+          "reason": "Routine checkup"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "38",
+          "date": "2023-12-01"
+        },
+        {
+          "test_name": "CBC",
+          "value": "57",
+          "date": "2023-01-09"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "128",
+          "date": "2023-02-24"
+        }
+      ],
+      "conditions": [
+        "Asthma",
+        "Type 2 Diabetes",
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00024",
+      "name": "Diana Johnson",
+      "age": 32,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "5856 Main St, Centerville",
+      "contact": {
+        "phone": "322-277-3362",
+        "email": "diana.johnson@example.com"
+      },
+      "lab_reports": [
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "136",
+          "date": "2023-03-07"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "137",
+          "date": "2023-10-09"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Latex",
+          "severity": "Severe"
+        }
+      ],
+      "conditions": [
+        "Hypertension",
+        "Osteoarthritis",
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00025",
+      "name": "Grace Jackson",
+      "age": 87,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "8146 Oak Ave, Georgetown",
+      "contact": {
+        "phone": "815-748-3235",
+        "email": "grace.jackson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2022-12-29"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-10-27",
+          "doctor": "Dr. Baker",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-01-16",
+          "doctor": "Dr. Frank",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-08-16",
+          "doctor": "Dr. Clark",
+          "reason": "Follow-up"
+        }
+      ],
+      "conditions": [
+        "Hypertension"
+      ]
+    },
+    {
+      "patient_id": "PID00026",
+      "name": "Victor Thomas",
+      "age": 89,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "7123 Maple Dr, Georgetown",
+      "contact": {
+        "phone": "501-405-4368",
+        "email": "victor.thomas@example.com"
+      },
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2021-09-04"
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-07-30"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "20mg",
+          "frequency": "Once daily",
+          "start_date": "2020-12-14"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2021-12-30"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-04-24",
+          "doctor": "Dr. Smith",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2022-12-11",
+          "doctor": "Dr. Adams",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-06-20",
+          "doctor": "Dr. Adams",
+          "reason": "Diabetes screening"
+        },
+        {
+          "date": "2022-05-29",
+          "doctor": "Dr. Davis",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "6.4",
+          "date": "2023-03-08"
+        }
+      ],
+      "conditions": [
+        "Hypertension",
+        "Anxiety",
+        "Hypothyroidism",
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00027",
+      "name": "Walter Miller",
+      "age": 48,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "8795 Pine Ln, Centerville",
+      "contact": {
+        "phone": "751-286-2701",
+        "email": "walter.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2020-07-01"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2022-02-08"
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "start_date": "2019-07-25"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "100mg",
+          "frequency": "Once daily",
+          "start_date": "2023-04-13"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-10-29",
+          "doctor": "Dr. Smith",
+          "reason": "Back pain"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Dust mites",
+          "severity": "Severe"
+        },
+        {
+          "allergen": "Peanuts",
+          "severity": "Mild"
+        },
+        {
+          "allergen": "Peanuts",
+          "severity": "Mild"
+        }
+      ],
+      "conditions": [
+        "Anxiety",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00028",
+      "name": "Judy Miller",
+      "age": 25,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "7842 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "669-634-2906",
+        "email": "judy.miller@example.com"
+      },
+      "visits": [
+        {
+          "date": "2023-09-24",
+          "doctor": "Dr. Smith",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-05-04",
+          "doctor": "Dr. Davis",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-03-26",
+          "doctor": "Dr. Frank",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-02-28",
+          "doctor": "Dr. Baker",
+          "reason": "Follow-up"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Vitamin D",
+          "value": "159",
+          "date": "2023-06-01"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "119",
+          "date": "2023-10-05"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "163",
+          "date": "2023-10-25"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Peanuts",
+          "severity": "Moderate"
+        },
+        "Penicillin",
+        "Aspirin"
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Osteoarthritis",
+        "Hyperlipidemia",
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00029",
+      "name": "Diana Johnson",
+      "age": 19,
+      "gender": "Male",
+      "blood_group": "AB-",
+      "address": "7840 Pine Ln, Georgetown",
+      "contact": {
+        "phone": "921-538-7590",
+        "email": "diana.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "20mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2018-07-23"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "10mg",
+          "frequency": "As needed",
+          "start_date": "2018-05-10"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-07-27",
+          "doctor": "Dr. Smith",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-01-01",
+          "doctor": "Dr. Ghosh",
+          "reason": "Back pain"
+        }
+      ],
+      "allergies": [
+        "Latex",
+        {
+          "allergen": "Dairy",
+          "severity": "Moderate"
+        },
+        "Dust mites"
+      ],
+      "conditions": [
+        "Depression",
+        "Osteoarthritis"
+      ]
+    },
+    {
+      "patient_id": "PID00030",
+      "name": "Charlie Miller",
+      "age": 68,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "2404 Main St, Riverside",
+      "contact": {
+        "phone": "801-324-7293",
+        "email": "charlie.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-06-27"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-02-20"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-07-20",
+          "doctor": "Dr. Evans",
+          "reason": "Routine checkup"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Urinalysis",
+          "value": "143",
+          "date": "2023-01-27"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "7.3",
+          "date": "2023-09-29"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "126",
+          "date": "2023-02-21"
+        }
+      ],
+      "conditions": [
+        "Osteoarthritis"
+      ]
+    },
+    {
+      "patient_id": "PID00031",
+      "name": "Ivan White",
+      "age": 32,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "address": "1180 Cedar Ct, Riverside",
+      "contact": {
+        "phone": "241-716-2510",
+        "email": "ivan.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2019-10-30"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2022-04-14"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "500mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2019-08-16"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "start_date": "2020-05-28"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-07-15",
+          "doctor": "Dr. Frank",
+          "reason": "Headache"
+        },
+        {
+          "date": "2022-08-01",
+          "doctor": "Dr. Ghosh",
+          "reason": "Annual physical"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Vitamin D",
+          "value": "180",
+          "date": "2023-03-13"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "121",
+          "date": "2023-04-17"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "129",
+          "date": "2023-03-01"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "conditions": [
+        "Hypertension",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00032",
+      "name": "Diana Wilson",
+      "age": 42,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "372 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "743-710-8121",
+        "email": "diana.wilson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-08-03"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-01-23",
+          "doctor": "Dr. Ghosh",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-10-25",
+          "doctor": "Dr. Evans",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-04-29",
+          "doctor": "Dr. Smith",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-10-10",
+          "doctor": "Dr. Smith",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2022-04-23",
+          "doctor": "Dr. Smith",
+          "reason": "Headache"
+        }
+      ],
+      "conditions": [
+        "Migraine",
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00033",
+      "name": "John Thomas",
+      "age": 47,
+      "gender": "Male",
+      "blood_group": "B+",
+      "address": "4232 Pine Ln, Riverside",
+      "contact": {
+        "phone": "520-336-7633",
+        "email": "john.thomas@example.com"
+      },
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2022-04-06"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-12-22"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-03-31",
+          "doctor": "Dr. Davis",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2022-12-30",
+          "doctor": "Dr. Smith",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2023-08-17",
+          "doctor": "Dr. Ghosh",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-04-19",
+          "doctor": "Dr. Baker",
+          "reason": "Headache"
+        }
+      ],
+      "conditions": [
+        "Hypertension"
+      ]
+    },
+    {
+      "patient_id": "PID00034",
+      "name": "Eve White",
+      "age": 79,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "5159 Cedar Ct, Riverside",
+      "contact": {
+        "phone": "253-975-7850",
+        "email": "eve.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-09-06"
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2022-12-09"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-06-19",
+          "doctor": "Dr. Ghosh",
+          "reason": "Back pain"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Urinalysis",
+          "value": "171",
+          "date": "2023-08-08"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "99",
+          "date": "2023-09-13"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "5.6",
+          "date": "2023-12-15"
+        }
+      ],
+      "conditions": [
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00035",
+      "name": "Trent Davis",
+      "age": 32,
+      "gender": "Male",
+      "blood_group": "AB-",
+      "address": "4678 Main St, Georgetown",
+      "contact": {
+        "phone": "454-622-7729",
+        "email": "trent.davis@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "start_date": "2023-02-12"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-03-02",
+          "doctor": "Dr. Frank",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-06-25",
+          "doctor": "Dr. Baker",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-12-02",
+          "doctor": "Dr. Baker",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-01-25",
+          "doctor": "Dr. Clark",
+          "reason": "Diabetes screening"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "156",
+          "date": "2023-01-25"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "184",
+          "date": "2023-11-23"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "188",
+          "date": "2023-05-20"
+        }
+      ],
+      "conditions": [
+        "Depression",
+        "Hypertension",
+        "Hyperlipidemia",
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00036",
+      "name": "Charlie Moore",
+      "age": 28,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "9449 Main St, Centerville",
+      "contact": {
+        "phone": "290-581-7806",
+        "email": "charlie.moore@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2021-12-29"
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-06-28"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "9.0",
+          "date": "2023-09-01"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "168",
+          "date": "2023-06-19"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "193",
+          "date": "2023-08-16"
+        }
+      ],
+      "conditions": [
+        "Depression",
+        "Asthma",
+        "Osteoarthritis",
+        "Type 2 Diabetes"
+      ]
+    },
+    {
+      "patient_id": "PID00037",
+      "name": "Alice Harris",
+      "age": 70,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "6907 Cedar Ct, Springfield",
+      "contact": {
+        "phone": "200-896-8757",
+        "email": "alice.harris@example.com"
+      },
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2022-10-18"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2018-01-01"
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": "Once daily",
+          "start_date": "2021-02-10"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "start_date": "2020-09-12"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Vitamin D",
+          "value": "88",
+          "date": "2023-01-13"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "4.6",
+          "date": "2023-02-13"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "Moderate"
+        },
+        "Sulfa drugs"
+      ]
+    },
+    {
+      "patient_id": "PID00038",
+      "name": "Ivan Johnson",
+      "age": 19,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "1230 Main St, Riverside",
+      "contact": {
+        "phone": "299-300-7914",
+        "email": "ivan.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "start_date": "2020-10-04"
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2022-09-05"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2023-11-13"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2021-12-16"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-03-10",
+          "doctor": "Dr. Clark",
+          "reason": "Routine checkup"
+        }
+      ],
+      "conditions": [
+        "Osteoarthritis",
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00039",
+      "name": "Eve Jackson",
+      "age": 73,
+      "gender": "Other",
+      "blood_group": "O-",
+      "address": "8846 Oak Ave, Riverside",
+      "contact": {
+        "phone": "764-263-9933",
+        "email": "eve.jackson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "100mg",
+          "frequency": "Once daily",
+          "start_date": "2021-07-17"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2020-12-21"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2023-10-02"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-03-30",
+          "doctor": "Dr. Baker",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-06-25",
+          "doctor": "Dr. Clark",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-05-11",
+          "doctor": "Dr. Ghosh",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-03-10",
+          "doctor": "Dr. Baker",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-09-24",
+          "doctor": "Dr. Adams",
+          "reason": "Fever and cough"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "CBC",
+          "value": "51",
+          "date": "2023-08-31"
+        },
+        {
+          "test_name": "Thyroid Panel",
+          "value": "122",
+          "date": "2023-08-05"
+        }
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Migraine",
+        "Depression",
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00040",
+      "name": "Jane Anderson",
+      "age": 31,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "5230 Cedar Ct, Riverside",
+      "contact": {
+        "phone": "786-867-3263",
+        "email": "jane.anderson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "100mg",
+          "frequency": "Once daily",
+          "start_date": "2021-07-16"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "50mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-07-30"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": "Once daily",
+          "start_date": "2023-07-08"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-06-22",
+          "doctor": "Dr. Frank",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2022-08-05",
+          "doctor": "Dr. Adams",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2022-08-23",
+          "doctor": "Dr. Baker",
+          "reason": "Fever and cough"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "35",
+          "date": "2023-09-25"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "41",
+          "date": "2023-04-26"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "conditions": [
+        "Anxiety",
+        "Osteoarthritis"
+      ]
+    },
+    {
+      "patient_id": "PID00041",
+      "name": "Heidi Doe",
+      "age": 40,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "6961 Oak Ave, Springfield",
+      "contact": {
+        "phone": "623-826-9948",
+        "email": "heidi.doe@example.com"
+      },
+      "medications": [
+        {
+          "name": "Losartan",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2022-03-21"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2021-11-27"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "10mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2023-03-02"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": "Once daily",
+          "start_date": "2021-09-01"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-04-30",
+          "doctor": "Dr. Ghosh",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-01-27",
+          "doctor": "Dr. Ghosh",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-12-14",
+          "doctor": "Dr. Davis",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-07-28",
+          "doctor": "Dr. Frank",
+          "reason": "Headache"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "7.2",
+          "date": "2023-11-01"
+        },
+        {
+          "test_name": "Thyroid Panel",
+          "value": "158",
+          "date": "2023-02-11"
+        }
+      ],
+      "conditions": [
+        "Hyperlipidemia",
+        "Migraine",
+        "Hypertension"
+      ]
+    },
+    {
+      "patient_id": "PID00042",
+      "name": "Ivan Wilson",
+      "age": 79,
+      "gender": "Other",
+      "blood_group": "A-",
+      "address": "2816 Maple Dr, Centerville",
+      "contact": {
+        "phone": "963-958-1513",
+        "email": "ivan.wilson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "start_date": "2023-08-10"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2022-02-11"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2023-05-24"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-05-27",
+          "doctor": "Dr. Davis",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-03-31",
+          "doctor": "Dr. Adams",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-06-22",
+          "doctor": "Dr. Davis",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-08-08",
+          "doctor": "Dr. Baker",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-03-21",
+          "doctor": "Dr. Smith",
+          "reason": "Fever and cough"
+        }
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Hypertension",
+        "Type 2 Diabetes",
+        "Osteoarthritis"
+      ]
+    },
+    {
+      "patient_id": "PID00043",
+      "name": "Diana Moore",
+      "age": 65,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "762 Cedar Ct, Springfield",
+      "contact": {
+        "phone": "494-259-7807",
+        "email": "diana.moore@example.com"
+      },
+      "visits": [
+        {
+          "date": "2022-01-12",
+          "doctor": "Dr. Smith",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-12-29",
+          "doctor": "Dr. Evans",
+          "reason": "Annual physical"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "152",
+          "date": "2023-07-12"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "170",
+          "date": "2023-05-06"
+        },
+        {
+          "test_name": "CBC",
+          "value": "175",
+          "date": "2023-06-16"
+        }
+      ],
+      "allergies": [
+        "Dairy",
+        {
+          "allergen": "Dairy",
+          "severity": "Moderate"
+        },
+        "Peanuts"
+      ],
+      "conditions": [
+        "Depression",
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00044",
+      "name": "Ivan White",
+      "age": 84,
+      "gender": "Male",
+      "blood_group": "O-",
+      "address": "9572 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "871-862-4330",
+        "email": "ivan.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2020-11-09"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-07-15",
+          "doctor": "Dr. Smith",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-12-15",
+          "doctor": "Dr. Ghosh",
+          "reason": "Fever and cough"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "75",
+          "date": "2023-02-12"
+        },
+        {
+          "test_name": "CBC",
+          "value": "39",
+          "date": "2023-08-28"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "85",
+          "date": "2023-08-22"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Pollen",
+          "severity": "Severe"
+        },
+        "Latex"
+      ],
+      "conditions": [
+        "Depression",
+        "Asthma",
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00045",
+      "name": "Eve Johnson",
+      "age": 38,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "588 Main St, Georgetown",
+      "contact": {
+        "phone": "312-549-3612",
+        "email": "eve.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2020-11-11"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2019-09-06"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2022-11-21"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-12-28",
+          "doctor": "Dr. Davis",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Urinalysis",
+          "value": "66",
+          "date": "2023-01-13"
+        }
+      ],
+      "conditions": [
+        "Depression"
+      ]
+    },
+    {
+      "patient_id": "PID00046",
+      "name": "Eve Moore",
+      "age": 65,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "8822 Main St, Springfield",
+      "contact": {
+        "phone": "344-487-1142",
+        "email": "eve.moore@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-08-04"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "100mg",
+          "frequency": "As needed",
+          "start_date": "2019-07-03"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-12-15"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2020-06-23"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-11-11",
+          "doctor": "Dr. Ghosh",
+          "reason": "Diabetes screening"
+        },
+        {
+          "date": "2022-08-10",
+          "doctor": "Dr. Frank",
+          "reason": "Back pain"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "4.6",
+          "date": "2023-01-21"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "198",
+          "date": "2023-05-14"
+        },
+        {
+          "test_name": "Thyroid Panel",
+          "value": "61",
+          "date": "2023-03-04"
+        }
+      ],
+      "conditions": [
+        "Depression",
+        "Osteoarthritis",
+        "Hypertension",
+        "Anxiety"
+      ]
+    },
+    {
+      "patient_id": "PID00047",
+      "name": "Jane Martin",
+      "age": 52,
+      "gender": "Other",
+      "blood_group": "A-",
+      "address": "2067 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "228-404-9815",
+        "email": "jane.martin@example.com"
+      },
+      "visits": [
+        {
+          "date": "2022-02-17",
+          "doctor": "Dr. Ghosh",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-12-23",
+          "doctor": "Dr. Clark",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-08-07",
+          "doctor": "Dr. Ghosh",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-04-20",
+          "doctor": "Dr. Clark",
+          "reason": "Headache"
+        },
+        {
+          "date": "2022-12-18",
+          "doctor": "Dr. Ghosh",
+          "reason": "Back pain"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "8.0",
+          "date": "2023-04-03"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "39",
+          "date": "2023-10-15"
+        },
+        {
+          "test_name": "CBC",
+          "value": "163",
+          "date": "2023-01-17"
+        }
+      ],
+      "conditions": [
+        "Anxiety"
+      ]
+    },
+    {
+      "patient_id": "PID00048",
+      "name": "Mallory Martin",
+      "age": 44,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "6984 Pine Ln, Riverside",
+      "contact": {
+        "phone": "635-775-6464",
+        "email": "mallory.martin@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-10-01"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-12-17",
+          "doctor": "Dr. Frank",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-12-08",
+          "doctor": "Dr. Baker",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-03-24",
+          "doctor": "Dr. Adams",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-01-21",
+          "doctor": "Dr. Adams",
+          "reason": "Headache"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "167",
+          "date": "2023-03-23"
+        }
+      ],
+      "conditions": [
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00049",
+      "name": "Eve Taylor",
+      "age": 72,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "3400 Maple Dr, Riverside",
+      "contact": {
+        "phone": "849-574-4231",
+        "email": "eve.taylor@example.com"
+      },
+      "visits": [
+        {
+          "date": "2022-03-01",
+          "doctor": "Dr. Davis",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Urinalysis",
+          "value": "176",
+          "date": "2023-11-16"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "12",
+          "date": "2023-03-27"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "31",
+          "date": "2023-01-31"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00050",
+      "name": "Judy White",
+      "age": 71,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "4100 Main St, Springfield",
+      "contact": {
+        "phone": "274-977-2556",
+        "email": "judy.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-01-16"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "20mg",
+          "frequency": "As needed",
+          "start_date": "2022-01-09"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "50mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2019-03-19"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-10-11",
+          "doctor": "Dr. Clark",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-06-15",
+          "doctor": "Dr. Baker",
+          "reason": "Back pain"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "59",
+          "date": "2023-04-12"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "62",
+          "date": "2023-05-26"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "111",
+          "date": "2023-08-11"
+        }
+      ],
+      "conditions": [
+        "Asthma",
+        "Anxiety",
+        "Depression"
+      ]
+    },
+    {
+      "patient_id": "PID00051",
+      "name": "Mallory Miller",
+      "age": 29,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "8724 Cedar Ct, Springfield",
+      "contact": {
+        "phone": "705-392-3691",
+        "email": "mallory.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "20mg",
+          "frequency": "As needed",
+          "start_date": "2020-10-30"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2020-01-26"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2023-11-25"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2018-02-27"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-05-20",
+          "doctor": "Dr. Adams",
+          "reason": "Diabetes screening"
+        },
+        {
+          "date": "2022-03-16",
+          "doctor": "Dr. Smith",
+          "reason": "Follow-up"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "98",
+          "date": "2023-07-03"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "conditions": [
+        "Depression"
+      ]
+    },
+    {
+      "patient_id": "PID00052",
+      "name": "Frank Johnson",
+      "age": 41,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "5632 Maple Dr, Riverside",
+      "contact": {
+        "phone": "532-894-8018",
+        "email": "frank.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-08-24"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2019-06-09"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "20mg",
+          "frequency": "Once daily",
+          "start_date": "2019-05-10"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-01-10"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-03-21",
+          "doctor": "Dr. Smith",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-04-12",
+          "doctor": "Dr. Smith",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-03-29",
+          "doctor": "Dr. Ghosh",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-09-07",
+          "doctor": "Dr. Baker",
+          "reason": "Annual physical"
+        }
+      ],
+      "allergies": [
+        "Penicillin",
+        "Pollen"
+      ],
+      "conditions": [
+        "Depression",
+        "Osteoarthritis"
+      ]
+    },
+    {
+      "patient_id": "PID00053",
+      "name": "Walter Wilson",
+      "age": 59,
+      "gender": "Other",
+      "blood_group": "A-",
+      "address": "1451 Cedar Ct, Springfield",
+      "contact": {
+        "phone": "693-711-4108",
+        "email": "walter.wilson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "start_date": "2019-10-15"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-01-15"
+        }
+      ],
+      "conditions": [
+        "Migraine",
+        "Type 2 Diabetes",
+        "Hypertension",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00054",
+      "name": "Jane White",
+      "age": 59,
+      "gender": "Male",
+      "blood_group": "AB-",
+      "address": "5956 Oak Ave, Centerville",
+      "contact": {
+        "phone": "330-920-9008",
+        "email": "jane.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-05-21"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2022-05-28"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-12-29",
+          "doctor": "Dr. Smith",
+          "reason": "Diabetes screening"
+        },
+        {
+          "date": "2023-05-20",
+          "doctor": "Dr. Adams",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-11-23",
+          "doctor": "Dr. Frank",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-09-10",
+          "doctor": "Dr. Davis",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-07-29",
+          "doctor": "Dr. Frank",
+          "reason": "Fever and cough"
+        }
+      ],
+      "conditions": [
+        "Osteoarthritis",
+        "Migraine",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00055",
+      "name": "Trent Martin",
+      "age": 73,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "8511 Oak Ave, Springfield",
+      "contact": {
+        "phone": "684-578-5122",
+        "email": "trent.martin@example.com"
+      },
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "20mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2021-03-28"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-02-03",
+          "doctor": "Dr. Davis",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2022-05-29",
+          "doctor": "Dr. Clark",
+          "reason": "Fever and cough"
+        }
+      ],
+      "allergies": [
+        "Sulfa drugs",
+        {
+          "allergen": "Latex",
+          "severity": "Mild"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00056",
+      "name": "Mallory Harris",
+      "age": 24,
+      "gender": "Male",
+      "blood_group": "AB-",
+      "address": "6430 Main St, Springfield",
+      "contact": {
+        "phone": "455-442-3350",
+        "email": "mallory.harris@example.com"
+      },
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "10mg",
+          "frequency": "As needed",
+          "start_date": "2022-01-29"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-03-30",
+          "doctor": "Dr. Frank",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2022-03-31",
+          "doctor": "Dr. Davis",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-05-27",
+          "doctor": "Dr. Smith",
+          "reason": "Headache"
+        },
+        {
+          "date": "2022-05-06",
+          "doctor": "Dr. Ghosh",
+          "reason": "Annual physical"
+        }
+      ],
+      "conditions": [
+        "Anxiety",
+        "Hypothyroidism",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00057",
+      "name": "Victor Johnson",
+      "age": 66,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "6755 Maple Dr, Springfield",
+      "contact": {
+        "phone": "227-961-9056",
+        "email": "victor.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "start_date": "2020-07-22"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-01-05",
+          "doctor": "Dr. Ghosh",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2023-03-02",
+          "doctor": "Dr. Ghosh",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2023-06-06",
+          "doctor": "Dr. Adams",
+          "reason": "Routine checkup"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "120",
+          "date": "2023-02-02"
+        }
+      ],
+      "conditions": [
+        "Type 2 Diabetes",
+        "Hyperlipidemia"
+      ]
+    },
+    {
+      "patient_id": "PID00058",
+      "name": "Alice Jackson",
+      "age": 54,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "2324 Maple Dr, Riverside",
+      "contact": {
+        "phone": "780-737-4720",
+        "email": "alice.jackson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": "Once daily",
+          "start_date": "2018-07-15"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2021-07-02"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-06-20",
+          "doctor": "Dr. Frank",
+          "reason": "Fever and cough"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "153",
+          "date": "2023-07-27"
+        },
+        {
+          "test_name": "Thyroid Panel",
+          "value": "125",
+          "date": "2023-01-15"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Dust mites",
+          "severity": "Moderate"
+        },
+        "Aspirin"
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Hyperlipidemia",
+        "Anxiety",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00059",
+      "name": "John Johnson",
+      "age": 41,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "2196 Oak Ave, Riverside",
+      "contact": {
+        "phone": "242-680-1628",
+        "email": "john.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Losartan",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-05-22"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "start_date": "2019-03-12"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-07-17",
+          "doctor": "Dr. Ghosh",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-04-09",
+          "doctor": "Dr. Adams",
+          "reason": "Routine checkup"
+        }
+      ],
+      "allergies": [
+        "Latex",
+        {
+          "allergen": "Sulfa drugs",
+          "severity": "Moderate"
+        },
+        {
+          "allergen": "Latex",
+          "severity": "Moderate"
+        }
+      ],
+      "conditions": [
+        "Depression",
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00060",
+      "name": "Peggy Wilson",
+      "age": 39,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "4346 Pine Ln, Riverside",
+      "contact": {
+        "phone": "292-403-6539",
+        "email": "peggy.wilson@example.com"
+      },
+      "visits": [
+        {
+          "date": "2023-12-23",
+          "doctor": "Dr. Davis",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-12-11",
+          "doctor": "Dr. Davis",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-02-07",
+          "doctor": "Dr. Adams",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-03-13",
+          "doctor": "Dr. Adams",
+          "reason": "Annual physical"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "6.5",
+          "date": "2023-11-24"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "20",
+          "date": "2023-03-07"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "164",
+          "date": "2023-04-25"
+        }
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Migraine",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00061",
+      "name": "Peggy Miller",
+      "age": 62,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "8239 Main St, Georgetown",
+      "contact": {
+        "phone": "204-390-5363",
+        "email": "peggy.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2023-06-26"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2023-09-24"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2019-03-23"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "10mg",
+          "frequency": "As needed",
+          "start_date": "2021-06-28"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-01-17",
+          "doctor": "Dr. Ghosh",
+          "reason": "Headache"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "26",
+          "date": "2023-12-23"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "189",
+          "date": "2023-06-24"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Latex",
+          "severity": "Mild"
+        },
+        "Aspirin",
+        {
+          "allergen": "Penicillin",
+          "severity": "Mild"
+        }
+      ],
+      "conditions": [
+        "Depression",
+        "Asthma",
+        "Hypertension",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00062",
+      "name": "Bob Anderson",
+      "age": 53,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "9945 Pine Ln, Riverside",
+      "contact": {
+        "phone": "569-568-1565",
+        "email": "bob.anderson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2022-09-13"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2023-11-14"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "10mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2023-11-21"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-11-03",
+          "doctor": "Dr. Adams",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2023-01-06",
+          "doctor": "Dr. Baker",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-08-14",
+          "doctor": "Dr. Evans",
+          "reason": "Diabetes screening"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Vitamin D",
+          "value": "136",
+          "date": "2023-03-23"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "39",
+          "date": "2023-04-12"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Peanuts",
+          "severity": "Severe"
+        }
+      ],
+      "conditions": [
+        "Migraine",
+        "Type 2 Diabetes",
+        "Osteoarthritis"
+      ]
+    },
+    {
+      "patient_id": "PID00063",
+      "name": "Diana Jackson",
+      "age": 80,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "1297 Pine Ln, Springfield",
+      "contact": {
+        "phone": "615-575-5257",
+        "email": "diana.jackson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "10mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2023-05-16"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2018-06-06"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2018-01-08"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "20mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-08-21"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-11-10",
+          "doctor": "Dr. Ghosh",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-12-22",
+          "doctor": "Dr. Frank",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2023-10-26",
+          "doctor": "Dr. Evans",
+          "reason": "Headache"
+        },
+        {
+          "date": "2022-12-08",
+          "doctor": "Dr. Clark",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-04-09",
+          "doctor": "Dr. Davis",
+          "reason": "Fever and cough"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "151",
+          "date": "2023-06-21"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "112",
+          "date": "2023-11-02"
+        }
+      ],
+      "conditions": [
+        "Asthma",
+        "Depression",
+        "Anxiety",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00064",
+      "name": "Grace Johnson",
+      "age": 77,
+      "gender": "Other",
+      "blood_group": "O-",
+      "address": "4223 Pine Ln, Springfield",
+      "contact": {
+        "phone": "956-714-9435",
+        "email": "grace.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2019-02-09"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "20mg",
+          "frequency": "As needed",
+          "start_date": "2021-06-15"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2020-07-03"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2019-05-01"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-09-10",
+          "doctor": "Dr. Baker",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-02-28",
+          "doctor": "Dr. Evans",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-10-05",
+          "doctor": "Dr. Clark",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-08-02",
+          "doctor": "Dr. Baker",
+          "reason": "Follow-up"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "CBC",
+          "value": "48",
+          "date": "2023-04-01"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "6.7",
+          "date": "2023-04-27"
+        },
+        {
+          "test_name": "CBC",
+          "value": "29",
+          "date": "2023-04-11"
+        }
+      ],
+      "allergies": [
+        "Peanuts"
+      ]
+    },
+    {
+      "patient_id": "PID00065",
+      "name": "Walter Miller",
+      "age": 20,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "8041 Oak Ave, Riverside",
+      "contact": {
+        "phone": "936-547-9372",
+        "email": "walter.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "20mg",
+          "frequency": "As needed",
+          "start_date": "2018-07-09"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2022-07-14"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2023-05-26"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": "As needed",
+          "start_date": "2018-11-15"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "16",
+          "date": "2023-06-22"
+        },
+        {
+          "test_name": "Urinalysis",
+          "value": "103",
+          "date": "2023-07-06"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "6.7",
+          "date": "2023-02-06"
+        }
+      ],
+      "conditions": [
+        "Anxiety",
+        "Type 2 Diabetes",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00066",
+      "name": "Grace Johnson",
+      "age": 63,
+      "gender": "Male",
+      "blood_group": "A+",
+      "address": "9278 Pine Ln, Georgetown",
+      "contact": {
+        "phone": "794-545-5398",
+        "email": "grace.johnson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "start_date": "2021-02-10"
+        },
+        {
+          "name": "Albuterol",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "start_date": "2018-04-13"
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "10mg",
+          "frequency": "Twice daily",
+          "start_date": "2020-08-14"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-08-12",
+          "doctor": "Dr. Frank",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2023-07-17",
+          "doctor": "Dr. Davis",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-12-24",
+          "doctor": "Dr. Adams",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-03-14",
+          "doctor": "Dr. Frank",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-08-17",
+          "doctor": "Dr. Ghosh",
+          "reason": "Diabetes screening"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "6.7",
+          "date": "2023-03-26"
+        },
+        {
+          "test_name": "Thyroid Panel",
+          "value": "165",
+          "date": "2023-11-10"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "142",
+          "date": "2023-08-15"
+        }
+      ],
+      "allergies": [
+        "Peanuts",
+        "Peanuts",
+        {
+          "allergen": "Dust mites",
+          "severity": "Mild"
+        }
+      ],
+      "conditions": [
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00067",
+      "name": "Judy Smith",
+      "age": 74,
+      "gender": "Female",
+      "blood_group": "B-",
+      "address": "5864 Maple Dr, Riverside",
+      "contact": {
+        "phone": "802-908-1905",
+        "email": "judy.smith@example.com"
+      },
+      "visits": [
+        {
+          "date": "2022-07-28",
+          "doctor": "Dr. Frank",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-06-14",
+          "doctor": "Dr. Davis",
+          "reason": "Fever and cough"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "4.7",
+          "date": "2023-10-27"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "44",
+          "date": "2023-12-30"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Aspirin",
+          "severity": "Moderate"
+        },
+        {
+          "allergen": "Dairy",
+          "severity": "Severe"
+        },
+        "Dairy"
+      ],
+      "conditions": [
+        "Anxiety",
+        "Hypertension"
+      ]
+    },
+    {
+      "patient_id": "PID00068",
+      "name": "Victor Smith",
+      "age": 63,
+      "gender": "Male",
+      "blood_group": "AB-",
+      "address": "1307 Pine Ln, Georgetown",
+      "contact": {
+        "phone": "490-632-8220",
+        "email": "victor.smith@example.com"
+      },
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2020-12-10"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "start_date": "2018-01-01"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-12-16",
+          "doctor": "Dr. Davis",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-08-29",
+          "doctor": "Dr. Davis",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-10-18",
+          "doctor": "Dr. Evans",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-11-18",
+          "doctor": "Dr. Clark",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2023-07-28",
+          "doctor": "Dr. Frank",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "CBC",
+          "value": "28",
+          "date": "2023-05-05"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "121",
+          "date": "2023-10-30"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Aspirin",
+          "severity": "Mild"
+        },
+        "Latex",
+        {
+          "allergen": "Penicillin",
+          "severity": "Mild"
+        }
+      ],
+      "conditions": [
+        "Hyperlipidemia",
+        "Osteoarthritis",
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00069",
+      "name": "Judy White",
+      "age": 34,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "address": "8238 Maple Dr, Georgetown",
+      "contact": {
+        "phone": "326-760-7808",
+        "email": "judy.white@example.com"
+      },
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2019-01-23"
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "10mg",
+          "frequency": "As needed",
+          "start_date": "2020-12-11"
+        },
+        {
+          "name": "Metformin",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2021-10-07"
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": "As needed",
+          "start_date": "2022-11-01"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-03-06",
+          "doctor": "Dr. Frank",
+          "reason": "Fever and cough"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "Severe"
+        },
+        {
+          "allergen": "Peanuts",
+          "severity": "Mild"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00070",
+      "name": "Walter Miller",
+      "age": 76,
+      "gender": "Male",
+      "blood_group": "O-",
+      "address": "7878 Main St, Centerville",
+      "contact": {
+        "phone": "490-259-5637",
+        "email": "walter.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "100mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2020-04-12"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-12-07",
+          "doctor": "Dr. Adams",
+          "reason": "Annual physical"
+        },
+        {
+          "date": "2022-05-16",
+          "doctor": "Dr. Clark",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-12-27",
+          "doctor": "Dr. Davis",
+          "reason": "Annual physical"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Thyroid Panel",
+          "value": "164",
+          "date": "2023-01-26"
+        },
+        {
+          "test_name": "Lipid Panel",
+          "value": "176",
+          "date": "2023-03-25"
+        },
+        {
+          "test_name": "Vitamin D",
+          "value": "99",
+          "date": "2023-07-04"
+        }
+      ],
+      "conditions": [
+        "Anxiety",
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00071",
+      "name": "Charlie Miller",
+      "age": 60,
+      "gender": "Female",
+      "blood_group": "B-",
+      "address": "3885 Main St, Riverside",
+      "contact": {
+        "phone": "582-547-3400",
+        "email": "charlie.miller@example.com"
+      },
+      "medications": [
+        {
+          "name": "Losartan",
+          "dosage": "200mg",
+          "frequency": "Once daily",
+          "start_date": "2020-11-02"
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "10mg",
+          "frequency": "Every 8 hours",
+          "start_date": "2023-08-22"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-06-14"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-01-07",
+          "doctor": "Dr. Davis",
+          "reason": "Routine checkup"
+        },
+        {
+          "date": "2022-04-17",
+          "doctor": "Dr. Frank",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "CBC",
+          "value": "162",
+          "date": "2023-09-26"
+        }
+      ],
+      "conditions": [
+        "Migraine"
+      ]
+    },
+    {
+      "patient_id": "PID00072",
+      "name": "Sybil Moore",
+      "age": 41,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "3712 Cedar Ct, Centerville",
+      "contact": {
+        "phone": "972-508-6236",
+        "email": "sybil.moore@example.com"
+      },
+      "medications": [
+        {
+          "name": "Losartan",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "start_date": "2018-05-04"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": "Twice daily",
+          "start_date": "2020-11-30"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2022-07-18",
+          "doctor": "Dr. Baker",
+          "reason": "Fever and cough"
+        },
+        {
+          "date": "2023-03-18",
+          "doctor": "Dr. Baker",
+          "reason": "Back pain"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Dust mites",
+          "severity": "Mild"
+        },
+        "Latex",
+        "Dust mites"
+      ],
+      "conditions": [
+        "Hypertension"
+      ]
+    },
+    {
+      "patient_id": "PID00073",
+      "name": "Trent Moore",
+      "age": 82,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "5979 Maple Dr, Riverside",
+      "contact": {
+        "phone": "202-894-3654",
+        "email": "trent.moore@example.com"
+      },
+      "visits": [
+        {
+          "date": "2023-09-24",
+          "doctor": "Dr. Adams",
+          "reason": "Back pain"
+        },
+        {
+          "date": "2022-05-25",
+          "doctor": "Dr. Baker",
+          "reason": "Diabetes screening"
+        },
+        {
+          "date": "2023-01-15",
+          "doctor": "Dr. Frank",
+          "reason": "Back pain"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "33",
+          "date": "2023-05-23"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "4.1",
+          "date": "2023-11-12"
+        },
+        {
+          "test_name": "HbA1c",
+          "value": "5.9",
+          "date": "2023-05-11"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "Latex",
+          "severity": "Severe"
+        },
+        {
+          "allergen": "Aspirin",
+          "severity": "Severe"
+        },
+        {
+          "allergen": "Penicillin",
+          "severity": "Severe"
+        }
+      ],
+      "conditions": [
+        "Hypothyroidism"
+      ]
+    },
+    {
+      "patient_id": "PID00074",
+      "name": "Bob Jackson",
+      "age": 88,
+      "gender": "Other",
+      "blood_group": "B-",
+      "address": "8961 Maple Dr, Springfield",
+      "contact": {
+        "phone": "973-679-5457",
+        "email": "bob.jackson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Albuterol",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2022-03-30"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-11-07",
+          "doctor": "Dr. Evans",
+          "reason": "Blood pressure management"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "CBC",
+          "value": "100",
+          "date": "2023-12-11"
+        }
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "conditions": [
+        "Hypothyroidism",
+        "Asthma"
+      ]
+    },
+    {
+      "patient_id": "PID00075",
+      "name": "Trent Anderson",
+      "age": 83,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "2285 Cedar Ct, Georgetown",
+      "contact": {
+        "phone": "750-606-3041",
+        "email": "trent.anderson@example.com"
+      },
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "start_date": "2021-04-23"
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "50mg",
+          "frequency": "As needed",
+          "start_date": "2018-02-20"
+        },
+        {
+          "name": "Sertraline",
+          "dosage": "200mg",
+          "frequency": "As needed",
+          "start_date": "2021-10-27"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2023-05-20",
+          "doctor": "Dr. Adams",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2023-01-13",
+          "doctor": "Dr. Ghosh",
+          "reason": "Headache"
+        },
+        {
+          "date": "2023-10-23",
+          "doctor": "Dr. Evans",
+          "reason": "Follow-up"
+        },
+        {
+          "date": "2022-04-09",
+          "doctor": "Dr. Adams",
+          "reason": "Blood pressure management"
+        },
+        {
+          "date": "2022-03-02",
+          "doctor": "Dr. Davis",
+          "reason": "Headache"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lipid Panel",
+          "value": "185",
+          "date": "2023-11-16"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "49",
+          "date": "2023-11-26"
+        },
+        {
+          "test_name": "Comprehensive Metabolic Panel",
+          "value": "70",
+          "date": "2023-03-26"
+        }
+      ],
+      "allergies": [
+        "Dust mites",
+        "Pollen",
+        {
+          "allergen": "Sulfa drugs",
+          "severity": "Moderate"
+        }
+      ],
+      "conditions": [
+        "Depression",
+        "Type 2 Diabetes",
+        "Asthma"
+      ]
+    }
+  ]
+}

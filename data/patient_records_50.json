@@ -1,0 +1,2074 @@
+{
+  "patients": [
+    {
+      "patient_id": "P001",
+      "name": "Patient 1",
+      "age": 35,
+      "gender": "Female",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500001",
+        "email": "patient1@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "7.1%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. B",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P002",
+      "name": "Patient 2",
+      "age": 38,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500002",
+        "email": "patient2@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "6.7%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. C",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P003",
+      "name": "Patient 3",
+      "age": 56,
+      "gender": "Female",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "9876500003",
+        "email": "patient3@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "7.4%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. D",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P004",
+      "name": "Patient 4",
+      "age": 36,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500004",
+        "email": "patient4@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "8.1%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. E",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P005",
+      "name": "Patient 5",
+      "age": 67,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500005",
+        "email": "patient5@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "8.4%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. F",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P006",
+      "name": "Patient 6",
+      "age": 50,
+      "gender": "Female",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "9876500006",
+        "email": "patient6@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "7.4%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. G",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P007",
+      "name": "Patient 7",
+      "age": 66,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500007",
+        "email": "patient7@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "8.0%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. H",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P008",
+      "name": "Patient 8",
+      "age": 68,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500008",
+        "email": "patient8@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "6.6%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. I",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P009",
+      "name": "Patient 9",
+      "age": 27,
+      "gender": "Male",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500009",
+        "email": "patient9@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "9.0%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. J",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P010",
+      "name": "Patient 10",
+      "age": 51,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500010",
+        "email": "patient10@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "HbA1c",
+          "value": "9.0%",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. A",
+          "reason": "Diabetes Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P011",
+      "name": "Patient 11",
+      "age": 31,
+      "gender": "Female",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500011",
+        "email": "patient11@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "144/97 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. B",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P012",
+      "name": "Patient 12",
+      "age": 73,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500012",
+        "email": "patient12@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "132/92 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. C",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P013",
+      "name": "Patient 13",
+      "age": 68,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500013",
+        "email": "patient13@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "149/87 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. D",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P014",
+      "name": "Patient 14",
+      "age": 68,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500014",
+        "email": "patient14@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "145/95 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. E",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P015",
+      "name": "Patient 15",
+      "age": 58,
+      "gender": "Female",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500015",
+        "email": "patient15@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "131/83 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. F",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P016",
+      "name": "Patient 16",
+      "age": 75,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500016",
+        "email": "patient16@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "135/91 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. G",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P017",
+      "name": "Patient 17",
+      "age": 40,
+      "gender": "Male",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "9876500017",
+        "email": "patient17@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "165/93 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. H",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P018",
+      "name": "Patient 18",
+      "age": 70,
+      "gender": "Male",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "9876500018",
+        "email": "patient18@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "169/94 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. I",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P019",
+      "name": "Patient 19",
+      "age": 29,
+      "gender": "Female",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500019",
+        "email": "patient19@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "168/94 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. J",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P020",
+      "name": "Patient 20",
+      "age": 34,
+      "gender": "Male",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500020",
+        "email": "patient20@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Hypertension"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "value": "152/84 mmHg",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. A",
+          "reason": "Hypertension Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P021",
+      "name": "Patient 21",
+      "age": 37,
+      "gender": "Male",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500021",
+        "email": "patient21@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "202 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. B",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P022",
+      "name": "Patient 22",
+      "age": 53,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500022",
+        "email": "patient22@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "219 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. C",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P023",
+      "name": "Patient 23",
+      "age": 65,
+      "gender": "Female",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "9876500023",
+        "email": "patient23@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "229 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. D",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P024",
+      "name": "Patient 24",
+      "age": 55,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500024",
+        "email": "patient24@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "243 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. E",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P025",
+      "name": "Patient 25",
+      "age": 66,
+      "gender": "Female",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "9876500025",
+        "email": "patient25@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "209 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. F",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P026",
+      "name": "Patient 26",
+      "age": 74,
+      "gender": "Male",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "9876500026",
+        "email": "patient26@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "240 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. G",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P027",
+      "name": "Patient 27",
+      "age": 72,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500027",
+        "email": "patient27@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "239 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. H",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P028",
+      "name": "Patient 28",
+      "age": 60,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500028",
+        "email": "patient28@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "173 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. I",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P029",
+      "name": "Patient 29",
+      "age": 43,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500029",
+        "email": "patient29@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "204 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. J",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P030",
+      "name": "Patient 30",
+      "age": 74,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500030",
+        "email": "patient30@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Cholesterol",
+          "value": "210 mg/dL",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. A",
+          "reason": "Cardiac Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P031",
+      "name": "Patient 31",
+      "age": 75,
+      "gender": "Female",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500031",
+        "email": "patient31@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. B",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P032",
+      "name": "Patient 32",
+      "age": 25,
+      "gender": "Female",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "9876500032",
+        "email": "patient32@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. C",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P033",
+      "name": "Patient 33",
+      "age": 26,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500033",
+        "email": "patient33@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. D",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P034",
+      "name": "Patient 34",
+      "age": 39,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500034",
+        "email": "patient34@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. E",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P035",
+      "name": "Patient 35",
+      "age": 44,
+      "gender": "Female",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "9876500035",
+        "email": "patient35@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. F",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P036",
+      "name": "Patient 36",
+      "age": 58,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500036",
+        "email": "patient36@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. G",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P037",
+      "name": "Patient 37",
+      "age": 58,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "9876500037",
+        "email": "patient37@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. H",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P038",
+      "name": "Patient 38",
+      "age": 44,
+      "gender": "Female",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500038",
+        "email": "patient38@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. I",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P039",
+      "name": "Patient 39",
+      "age": 48,
+      "gender": "Female",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "9876500039",
+        "email": "patient39@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. J",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P040",
+      "name": "Patient 40",
+      "age": 62,
+      "gender": "Female",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500040",
+        "email": "patient40@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [
+        "Asthma"
+      ],
+      "medications": [
+        {
+          "name": "Salbutamol",
+          "dosage": "500mg",
+          "frequency": "Once Daily"
+        },
+        {
+          "name": "Budesonide",
+          "dosage": "10mg",
+          "frequency": "Once Daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Lung Function",
+          "value": "Mild Obstruction",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. A",
+          "reason": "Asthma Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P041",
+      "name": "Patient 41",
+      "age": 73,
+      "gender": "Female",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500041",
+        "email": "patient41@example.com"
+      },
+      "address": "Chennai, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. B",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P042",
+      "name": "Patient 42",
+      "age": 28,
+      "gender": "Female",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500042",
+        "email": "patient42@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. C",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P043",
+      "name": "Patient 43",
+      "age": 61,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500043",
+        "email": "patient43@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. D",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P044",
+      "name": "Patient 44",
+      "age": 42,
+      "gender": "Female",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500044",
+        "email": "patient44@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. E",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P045",
+      "name": "Patient 45",
+      "age": 75,
+      "gender": "Female",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500045",
+        "email": "patient45@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Dust"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. F",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P046",
+      "name": "Patient 46",
+      "age": 25,
+      "gender": "Female",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500046",
+        "email": "patient46@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. G",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P047",
+      "name": "Patient 47",
+      "age": 57,
+      "gender": "Female",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "9876500047",
+        "email": "patient47@example.com"
+      },
+      "address": "Mumbai, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. H",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P048",
+      "name": "Patient 48",
+      "age": 32,
+      "gender": "Male",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9876500048",
+        "email": "patient48@example.com"
+      },
+      "address": "Pune, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. I",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P049",
+      "name": "Patient 49",
+      "age": 25,
+      "gender": "Male",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "9876500049",
+        "email": "patient49@example.com"
+      },
+      "address": "Bangalore, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "None"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. J",
+          "reason": "Healthy Review"
+        }
+      ]
+    },
+    {
+      "patient_id": "P050",
+      "name": "Patient 50",
+      "age": 61,
+      "gender": "Female",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "9876500050",
+        "email": "patient50@example.com"
+      },
+      "address": "Hyderabad, India",
+      "conditions": [],
+      "medications": [],
+      "allergies": [
+        "Pollen"
+      ],
+      "lab_reports": [
+        {
+          "test_name": "General Checkup",
+          "value": "Normal",
+          "date": "2025-05-15"
+        }
+      ],
+      "visits": [
+        {
+          "date": "2025-05-15",
+          "doctor": "Dr. A",
+          "reason": "Healthy Review"
+        }
+      ]
+    }
+  ]
+}

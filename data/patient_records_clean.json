@@ -1,0 +1,5927 @@
+{
+  "patients": [
+    {
+      "patient_id": "PID00001",
+      "name": "Bob Miller",
+      "age": 76,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "7848 Cedar St, City",
+      "contact": {
+        "phone": "628-121-3914",
+        "email": "user1@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Osteoarthritis",
+        "Hypertension",
+        "Asthma"
+      ],
+      "allergies": [
+        "Latex",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2013-08-08"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2021-11-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "183"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "165"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "84"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00002",
+      "name": "Bob Miller",
+      "age": 97,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "727 Pine St, City",
+      "contact": {
+        "phone": "216-897-9072",
+        "email": "user2@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Osteoarthritis",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2020-06-20"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2019-11-08"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "191"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "180"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "195"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00003",
+      "name": "Alice Johnson",
+      "age": 41,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "8404 Pine St, City",
+      "contact": {
+        "phone": "484-774-5815",
+        "email": "user3@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Osteoarthritis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2023-08-26"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2011-02-05"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "193"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00004",
+      "name": "John Doe",
+      "age": 11,
+      "gender": "Female",
+      "blood_group": "O-",
+      "address": "6745 Maple St, City",
+      "contact": {
+        "phone": "970-438-8914",
+        "email": "user4@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2017-08-11"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2019-01-02"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "151"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "129"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "182"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00005",
+      "name": "Jane Wilson",
+      "age": 91,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "2646 Oak St, City",
+      "contact": {
+        "phone": "290-516-5881",
+        "email": "user5@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Osteoarthritis",
+        "Asthma"
+      ],
+      "allergies": [
+        "Latex",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2012-08-31"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2019-08-24"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2021-02-20"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "146"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "189"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "98"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00006",
+      "name": "Bob Miller",
+      "age": 19,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "5834 Pine St, City",
+      "contact": {
+        "phone": "293-116-6839",
+        "email": "user6@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Asthma",
+        "Hypertension",
+        "Asthma"
+      ],
+      "allergies": [
+        "Pollen",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2013-09-01"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2016-07-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "145"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00007",
+      "name": "Bob Miller",
+      "age": 17,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "652 Cedar St, City",
+      "contact": {
+        "phone": "451-687-9112",
+        "email": "user7@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Asthma",
+        "Asthma"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2023-10-25"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2011-10-19"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2016-11-04"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "163"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "98"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00008",
+      "name": "Peggy Brown",
+      "age": 73,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "1322 Oak St, City",
+      "contact": {
+        "phone": "142-996-4449",
+        "email": "user8@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Rash",
+        "Asthma",
+        "Osteoarthritis",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2011-07-23"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2015-12-16"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2020-06-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "177"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "173"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "90"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00009",
+      "name": "Jane Wilson",
+      "age": 74,
+      "gender": "Other",
+      "blood_group": "O-",
+      "address": "9778 Cedar St, City",
+      "contact": {
+        "phone": "648-998-5719",
+        "email": "user9@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Osteoarthritis",
+        "Hypertension",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2018-03-21"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2019-11-18"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "152"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00010",
+      "name": "Jane Wilson",
+      "age": 54,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "1006 Maple St, City",
+      "contact": {
+        "phone": "460-281-6626",
+        "email": "user10@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2016-09-18"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "67"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "107"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00011",
+      "name": "John Doe",
+      "age": 33,
+      "gender": "Other",
+      "blood_group": "AB+",
+      "address": "9699 Cedar St, City",
+      "contact": {
+        "phone": "206-984-6593",
+        "email": "user11@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Asthma",
+        "Asthma"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Davis",
+          "date": "2014-03-06"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "162"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00012",
+      "name": "John Doe",
+      "age": 43,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "2889 Oak St, City",
+      "contact": {
+        "phone": "621-805-3067",
+        "email": "user12@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Hypertension",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Pollen",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2020-02-14"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2014-01-23"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "89"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00013",
+      "name": "Alice Johnson",
+      "age": 6,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "1940 Oak St, City",
+      "contact": {
+        "phone": "231-839-2306",
+        "email": "user13@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2013-10-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "136"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "140"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00014",
+      "name": "Victor Smith",
+      "age": 100,
+      "gender": "Other",
+      "blood_group": "B-",
+      "address": "7549 Cedar St, City",
+      "contact": {
+        "phone": "546-245-3296",
+        "email": "user14@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Asthma",
+        "Asthma",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2020-01-04"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "197"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "142"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "159"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00015",
+      "name": "Jane Wilson",
+      "age": 86,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "8015 Oak St, City",
+      "contact": {
+        "phone": "128-504-4216",
+        "email": "user15@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Asthma"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Baker",
+          "date": "2018-03-29"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2016-01-28"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "141"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "126"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "171"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00016",
+      "name": "Peggy Brown",
+      "age": 4,
+      "gender": "Other",
+      "blood_group": "O-",
+      "address": "4375 Cedar St, City",
+      "contact": {
+        "phone": "603-565-3152",
+        "email": "user16@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2010-11-21"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2013-10-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "141"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00017",
+      "name": "Victor Smith",
+      "age": 77,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "6387 Cedar St, City",
+      "contact": {
+        "phone": "844-536-5659",
+        "email": "user17@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2020-05-03"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2022-12-06"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "116"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "132"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "89"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00018",
+      "name": "Victor Smith",
+      "age": 23,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "9098 Oak St, City",
+      "contact": {
+        "phone": "445-195-8164",
+        "email": "user18@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Osteoarthritis",
+        "Osteoarthritis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Pollen",
+        "Latex",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2013-12-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "166"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "71"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00019",
+      "name": "Bob Miller",
+      "age": 2,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "2842 Maple St, City",
+      "contact": {
+        "phone": "950-225-5102",
+        "email": "user19@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Peanuts",
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2021-03-31"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2013-01-24"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "164"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "164"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "89"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00020",
+      "name": "Victor Smith",
+      "age": 73,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "address": "1529 Pine St, City",
+      "contact": {
+        "phone": "454-307-4221",
+        "email": "user20@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Asthma"
+      ],
+      "allergies": [
+        "Latex",
+        "Pollen",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2015-07-23"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00021",
+      "name": "Peggy Brown",
+      "age": 27,
+      "gender": "Female",
+      "blood_group": "B+",
+      "address": "4893 Maple St, City",
+      "contact": {
+        "phone": "224-370-1640",
+        "email": "user21@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2015-12-02"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2015-07-26"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "170"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "102"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "108"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00022",
+      "name": "Victor Smith",
+      "age": 72,
+      "gender": "Other",
+      "blood_group": "B-",
+      "address": "2926 Maple St, City",
+      "contact": {
+        "phone": "690-578-4673",
+        "email": "user22@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2015-05-03"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2022-12-23"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2012-02-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "145"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00023",
+      "name": "Victor Smith",
+      "age": 31,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "9807 Cedar St, City",
+      "contact": {
+        "phone": "414-220-2183",
+        "email": "user23@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Diabetes",
+        "Osteoarthritis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2010-02-27"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2022-05-05"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "188"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00024",
+      "name": "John Doe",
+      "age": 80,
+      "gender": "Female",
+      "blood_group": "O-",
+      "address": "317 Oak St, City",
+      "contact": {
+        "phone": "888-392-8299",
+        "email": "user24@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Pollen",
+        "Latex",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2019-11-05"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2016-02-22"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "125"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "60"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "125"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00025",
+      "name": "Peggy Brown",
+      "age": 25,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "6232 Oak St, City",
+      "contact": {
+        "phone": "905-803-5529",
+        "email": "user25@example.com"
+      },
+      "conditions": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2013-05-24"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2020-10-22"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2014-05-01"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "151"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00026",
+      "name": "Bob Miller",
+      "age": 28,
+      "gender": "Male",
+      "blood_group": "B+",
+      "address": "9796 Maple St, City",
+      "contact": {
+        "phone": "608-881-2771",
+        "email": "user26@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Asthma",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Latex",
+        "Peanuts",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2010-06-13"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2023-09-02"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2023-11-15"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "135"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00027",
+      "name": "Bob Miller",
+      "age": 34,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "6327 Pine St, City",
+      "contact": {
+        "phone": "688-205-7055",
+        "email": "user27@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Osteoarthritis",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2013-09-18"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2019-12-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "107"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "132"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00028",
+      "name": "Peggy Brown",
+      "age": 99,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "5399 Cedar St, City",
+      "contact": {
+        "phone": "986-435-1900",
+        "email": "user28@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Davis",
+          "date": "2011-04-18"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2022-05-17"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2016-03-09"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "109"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "155"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "187"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00029",
+      "name": "John Doe",
+      "age": 75,
+      "gender": "Other",
+      "blood_group": "B-",
+      "address": "2363 Pine St, City",
+      "contact": {
+        "phone": "649-173-5540",
+        "email": "user29@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2013-01-11"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2014-02-02"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "195"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00030",
+      "name": "Alice Johnson",
+      "age": 90,
+      "gender": "Female",
+      "blood_group": "O-",
+      "address": "339 Maple St, City",
+      "contact": {
+        "phone": "483-945-8097",
+        "email": "user30@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2023-10-15"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2021-06-22"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2021-11-30"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "179"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "100"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00031",
+      "name": "John Doe",
+      "age": 70,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "3538 Cedar St, City",
+      "contact": {
+        "phone": "182-497-3366",
+        "email": "user31@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Asthma",
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2019-09-22"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "172"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00032",
+      "name": "Alice Johnson",
+      "age": 23,
+      "gender": "Other",
+      "blood_group": "AB-",
+      "address": "206 Maple St, City",
+      "contact": {
+        "phone": "510-622-5214",
+        "email": "user32@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Osteoarthritis",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2016-08-06"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2016-11-20"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "104"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "168"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "184"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00033",
+      "name": "Peggy Brown",
+      "age": 9,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "1975 Oak St, City",
+      "contact": {
+        "phone": "145-605-2938",
+        "email": "user33@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2015-07-20"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "138"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "114"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "144"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00034",
+      "name": "John Doe",
+      "age": 24,
+      "gender": "Female",
+      "blood_group": "B+",
+      "address": "3316 Maple St, City",
+      "contact": {
+        "phone": "695-895-9568",
+        "email": "user34@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Hypertension",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Pollen",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2012-10-04"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2013-05-16"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "122"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00035",
+      "name": "Peggy Brown",
+      "age": 31,
+      "gender": "Female",
+      "blood_group": "B+",
+      "address": "878 Maple St, City",
+      "contact": {
+        "phone": "887-987-7362",
+        "email": "user35@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2014-06-08"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2018-04-25"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2019-04-22"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "198"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00036",
+      "name": "Victor Smith",
+      "age": 6,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "1348 Cedar St, City",
+      "contact": {
+        "phone": "744-527-8670",
+        "email": "user36@example.com"
+      },
+      "conditions": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Latex",
+        "Penicillin",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2014-07-13"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2013-03-06"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2023-06-24"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "180"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "132"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "146"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00037",
+      "name": "John Doe",
+      "age": 91,
+      "gender": "Other",
+      "blood_group": "AB-",
+      "address": "2898 Oak St, City",
+      "contact": {
+        "phone": "988-882-2203",
+        "email": "user37@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2017-07-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "149"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "116"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "126"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00038",
+      "name": "Alice Johnson",
+      "age": 88,
+      "gender": "Male",
+      "blood_group": "B+",
+      "address": "7129 Maple St, City",
+      "contact": {
+        "phone": "807-369-1681",
+        "email": "user38@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2016-11-04"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2010-03-04"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2021-06-18"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "93"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "140"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00039",
+      "name": "Peggy Brown",
+      "age": 24,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "9919 Cedar St, City",
+      "contact": {
+        "phone": "419-168-3267",
+        "email": "user39@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2022-11-03"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Baker",
+          "date": "2018-10-06"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2022-06-06"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "88"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "97"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00040",
+      "name": "John Doe",
+      "age": 51,
+      "gender": "Other",
+      "blood_group": "O-",
+      "address": "4950 Pine St, City",
+      "contact": {
+        "phone": "509-635-8659",
+        "email": "user40@example.com"
+      },
+      "conditions": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2016-02-22"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2016-09-30"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Baker",
+          "date": "2014-09-21"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "129"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00041",
+      "name": "Jane Wilson",
+      "age": 63,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "9206 Cedar St, City",
+      "contact": {
+        "phone": "130-821-9932",
+        "email": "user41@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Pollen",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2018-03-04"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2019-01-25"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "88"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "160"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00042",
+      "name": "Peggy Brown",
+      "age": 40,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "address": "3073 Oak St, City",
+      "contact": {
+        "phone": "412-275-5040",
+        "email": "user42@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Davis",
+          "date": "2017-08-21"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2015-06-20"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2019-02-12"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "124"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00043",
+      "name": "John Doe",
+      "age": 59,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "3155 Pine St, City",
+      "contact": {
+        "phone": "605-728-8803",
+        "email": "user43@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2014-08-16"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2016-11-25"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2021-09-17"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "196"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00044",
+      "name": "Peggy Brown",
+      "age": 33,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "1594 Maple St, City",
+      "contact": {
+        "phone": "746-822-5704",
+        "email": "user44@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2010-08-13"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "168"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00045",
+      "name": "Jane Wilson",
+      "age": 11,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "4192 Pine St, City",
+      "contact": {
+        "phone": "730-539-5650",
+        "email": "user45@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Osteoarthritis",
+        "Hypertension",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2015-05-06"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2021-06-29"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "151"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "161"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "158"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00046",
+      "name": "Bob Miller",
+      "age": 43,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "address": "4774 Pine St, City",
+      "contact": {
+        "phone": "415-616-1073",
+        "email": "user46@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2016-12-30"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2011-02-25"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2011-08-30"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "182"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00047",
+      "name": "Alice Johnson",
+      "age": 47,
+      "gender": "Other",
+      "blood_group": "AB+",
+      "address": "1100 Oak St, City",
+      "contact": {
+        "phone": "390-428-5517",
+        "email": "user47@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Rash",
+        "Osteoarthritis",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Peanuts",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2017-12-14"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2017-11-09"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "126"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "120"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00048",
+      "name": "Alice Johnson",
+      "age": 69,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "5209 Oak St, City",
+      "contact": {
+        "phone": "256-256-4552",
+        "email": "user48@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Baker",
+          "date": "2020-04-09"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2011-08-25"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "124"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "86"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "165"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00049",
+      "name": "Peggy Brown",
+      "age": 22,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "2687 Pine St, City",
+      "contact": {
+        "phone": "188-716-3765",
+        "email": "user49@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2021-05-13"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2014-08-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "185"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00050",
+      "name": "Victor Smith",
+      "age": 49,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "5064 Pine St, City",
+      "contact": {
+        "phone": "132-559-7937",
+        "email": "user50@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Anaphylaxis",
+        "Rash",
+        "Asthma",
+        "Asthma",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Penicillin",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2014-02-25"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2019-01-22"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Baker",
+          "date": "2013-04-08"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "152"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "61"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "83"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00051",
+      "name": "John Doe",
+      "age": 75,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "5984 Cedar St, City",
+      "contact": {
+        "phone": "787-301-4204",
+        "email": "user51@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Diabetes",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2015-10-27"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2020-11-20"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "158"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "133"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00052",
+      "name": "Bob Miller",
+      "age": 50,
+      "gender": "Female",
+      "blood_group": "O-",
+      "address": "5610 Pine St, City",
+      "contact": {
+        "phone": "161-138-6455",
+        "email": "user52@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Rash",
+        "Anaphylaxis",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Penicillin",
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2016-09-14"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Baker",
+          "date": "2015-01-11"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2020-04-22"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00053",
+      "name": "John Doe",
+      "age": 64,
+      "gender": "Female",
+      "blood_group": "O-",
+      "address": "7283 Cedar St, City",
+      "contact": {
+        "phone": "838-404-7205",
+        "email": "user53@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Anaphylaxis",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Latex",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2014-02-16"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2016-02-19"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "88"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "177"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "160"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00054",
+      "name": "Bob Miller",
+      "age": 7,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "2089 Cedar St, City",
+      "contact": {
+        "phone": "676-975-6458",
+        "email": "user54@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Diabetes",
+        "Asthma",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2015-11-02"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Davis",
+          "date": "2019-05-29"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2011-10-13"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "189"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00055",
+      "name": "Jane Wilson",
+      "age": 6,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "address": "6210 Maple St, City",
+      "contact": {
+        "phone": "108-607-2190",
+        "email": "user55@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Diabetes",
+        "Osteoarthritis",
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2010-12-12"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2016-05-19"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "146"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "121"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00056",
+      "name": "Jane Wilson",
+      "age": 43,
+      "gender": "Female",
+      "blood_group": "A+",
+      "address": "549 Cedar St, City",
+      "contact": {
+        "phone": "314-224-9733",
+        "email": "user56@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2022-04-04"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2012-10-16"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2020-07-08"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "74"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "196"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00057",
+      "name": "Alice Johnson",
+      "age": 76,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "address": "197 Pine St, City",
+      "contact": {
+        "phone": "802-738-7618",
+        "email": "user57@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2010-12-30"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Davis",
+          "date": "2020-02-24"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2016-02-26"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "135"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "144"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "157"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00058",
+      "name": "John Doe",
+      "age": 28,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "3270 Pine St, City",
+      "contact": {
+        "phone": "267-729-1693",
+        "email": "user58@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Anaphylaxis",
+        "Rash",
+        "Hypertension",
+        "Diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Pollen",
+        "Latex",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2012-09-11"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2010-01-25"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "88"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "120"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "109"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00059",
+      "name": "Jane Wilson",
+      "age": 7,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "1556 Maple St, City",
+      "contact": {
+        "phone": "892-394-9199",
+        "email": "user59@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2020-10-15"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2021-12-31"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2011-09-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "169"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00060",
+      "name": "John Doe",
+      "age": 16,
+      "gender": "Male",
+      "blood_group": "A+",
+      "address": "8491 Cedar St, City",
+      "contact": {
+        "phone": "750-583-1451",
+        "email": "user60@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2011-08-10"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2012-03-20"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "140"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00061",
+      "name": "John Doe",
+      "age": 42,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "9987 Maple St, City",
+      "contact": {
+        "phone": "458-413-2257",
+        "email": "user61@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Asthma",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2011-10-03"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2013-12-05"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "150"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00062",
+      "name": "Victor Smith",
+      "age": 30,
+      "gender": "Male",
+      "blood_group": "A+",
+      "address": "4863 Cedar St, City",
+      "contact": {
+        "phone": "168-290-2754",
+        "email": "user62@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Anaphylaxis",
+        "Diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Baker",
+          "date": "2020-12-02"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "154"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "142"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00063",
+      "name": "Victor Smith",
+      "age": 70,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "1050 Oak St, City",
+      "contact": {
+        "phone": "242-327-8292",
+        "email": "user63@example.com"
+      },
+      "conditions": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Davis",
+          "date": "2022-06-08"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2010-07-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "174"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "117"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "128"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00064",
+      "name": "Jane Wilson",
+      "age": 30,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "3694 Maple St, City",
+      "contact": {
+        "phone": "170-164-8562",
+        "email": "user64@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Hypertension",
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Peanuts",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Baker",
+          "date": "2020-01-14"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Baker",
+          "date": "2010-12-08"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Smith",
+          "date": "2023-12-12"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "119"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00065",
+      "name": "Jane Wilson",
+      "age": 36,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "3041 Pine St, City",
+      "contact": {
+        "phone": "588-945-9202",
+        "email": "user65@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2018-01-27"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "187"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00066",
+      "name": "Peggy Brown",
+      "age": 26,
+      "gender": "Male",
+      "blood_group": "B+",
+      "address": "8971 Maple St, City",
+      "contact": {
+        "phone": "337-753-9097",
+        "email": "user66@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Rash",
+        "Asthma"
+      ],
+      "allergies": [
+        "Pollen",
+        "Latex",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2016-07-31"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "196"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "119"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "121"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00067",
+      "name": "Alice Johnson",
+      "age": 99,
+      "gender": "Other",
+      "blood_group": "AB+",
+      "address": "1617 Oak St, City",
+      "contact": {
+        "phone": "237-441-7542",
+        "email": "user67@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Asthma"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2015-12-23"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "93"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "126"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "179"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00068",
+      "name": "Peggy Brown",
+      "age": 28,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "4512 Oak St, City",
+      "contact": {
+        "phone": "393-139-2716",
+        "email": "user68@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Latex",
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Baker",
+          "date": "2023-03-24"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "197"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00069",
+      "name": "Alice Johnson",
+      "age": 91,
+      "gender": "Female",
+      "blood_group": "O-",
+      "address": "714 Pine St, City",
+      "contact": {
+        "phone": "140-326-7352",
+        "email": "user69@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Latex",
+        "Peanuts",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2015-09-28"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "86"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "141"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00070",
+      "name": "Victor Smith",
+      "age": 19,
+      "gender": "Other",
+      "blood_group": "O+",
+      "address": "4526 Oak St, City",
+      "contact": {
+        "phone": "853-154-8291",
+        "email": "user70@example.com"
+      },
+      "conditions": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2022-01-19"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2013-05-12"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "131"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "181"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00071",
+      "name": "John Doe",
+      "age": 34,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "2087 Oak St, City",
+      "contact": {
+        "phone": "702-659-5275",
+        "email": "user71@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2023-06-13"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2023-10-21"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2012-08-05"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "195"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "62"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "136"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00072",
+      "name": "Bob Miller",
+      "age": 83,
+      "gender": "Female",
+      "blood_group": "B+",
+      "address": "9171 Maple St, City",
+      "contact": {
+        "phone": "195-522-1928",
+        "email": "user72@example.com"
+      },
+      "conditions": [
+        "Rash",
+        "Asthma",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin",
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2023-09-06"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2017-10-09"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "133"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "90"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "140"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00073",
+      "name": "Bob Miller",
+      "age": 17,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "460 Pine St, City",
+      "contact": {
+        "phone": "300-401-3820",
+        "email": "user73@example.com"
+      },
+      "conditions": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2021-09-26"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2023-11-27"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2015-05-06"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "78"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "170"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00074",
+      "name": "Bob Miller",
+      "age": 31,
+      "gender": "Other",
+      "blood_group": "A+",
+      "address": "7294 Maple St, City",
+      "contact": {
+        "phone": "904-742-9468",
+        "email": "user74@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Asthma",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Latex",
+        "Penicillin",
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2012-03-08"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2013-02-20"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "69"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "84"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00075",
+      "name": "Victor Smith",
+      "age": 7,
+      "gender": "Female",
+      "blood_group": "B-",
+      "address": "1331 Cedar St, City",
+      "contact": {
+        "phone": "394-879-7085",
+        "email": "user75@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Hypertension",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Smith",
+          "date": "2018-10-04"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00076",
+      "name": "Jane Wilson",
+      "age": 46,
+      "gender": "Other",
+      "blood_group": "AB-",
+      "address": "5591 Pine St, City",
+      "contact": {
+        "phone": "751-556-4415",
+        "email": "user76@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2013-03-05"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2022-04-04"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2011-11-10"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "142"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00077",
+      "name": "Victor Smith",
+      "age": 67,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "9805 Cedar St, City",
+      "contact": {
+        "phone": "258-512-6137",
+        "email": "user77@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Hypertension",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2016-12-17"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Davis",
+          "date": "2021-12-30"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2011-09-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "178"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "149"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "152"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00078",
+      "name": "Peggy Brown",
+      "age": 33,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "3422 Cedar St, City",
+      "contact": {
+        "phone": "821-586-8374",
+        "email": "user78@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Latex",
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2019-09-03"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Baker",
+          "date": "2014-02-19"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "200"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "169"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "143"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00079",
+      "name": "Jane Wilson",
+      "age": 48,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "1074 Oak St, City",
+      "contact": {
+        "phone": "741-987-1431",
+        "email": "user79@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2010-11-29"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2015-10-23"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2017-11-24"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "78"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00080",
+      "name": "Alice Johnson",
+      "age": 74,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "6477 Maple St, City",
+      "contact": {
+        "phone": "586-295-4969",
+        "email": "user80@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Asthma",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2011-07-03"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2017-09-16"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "",
+          "date": "2020-06-09"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "153"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00081",
+      "name": "Victor Smith",
+      "age": 14,
+      "gender": "Male",
+      "blood_group": "O-",
+      "address": "2687 Cedar St, City",
+      "contact": {
+        "phone": "292-300-3041",
+        "email": "user81@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Hypertension",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts",
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Davis",
+          "date": "2015-04-21"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "64"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00082",
+      "name": "Jane Wilson",
+      "age": 74,
+      "gender": "Male",
+      "blood_group": "O-",
+      "address": "7189 Cedar St, City",
+      "contact": {
+        "phone": "748-454-6764",
+        "email": "user82@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Diabetes",
+        "Asthma"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2018-04-28"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2023-05-30"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2010-04-16"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "95"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00083",
+      "name": "Jane Wilson",
+      "age": 50,
+      "gender": "Other",
+      "blood_group": "O-",
+      "address": "7737 Cedar St, City",
+      "contact": {
+        "phone": "536-932-6101",
+        "email": "user83@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2012-06-14"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "89"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00084",
+      "name": "Victor Smith",
+      "age": 1,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "1325 Cedar St, City",
+      "contact": {
+        "phone": "700-856-4556",
+        "email": "user84@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Rash",
+        "Hypertension",
+        "Diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Pollen",
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Davis",
+          "date": "2019-01-17"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2021-12-25"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Baker",
+          "date": "2018-01-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "107"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "164"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "170"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00085",
+      "name": "Bob Miller",
+      "age": 40,
+      "gender": "Female",
+      "blood_group": "A-",
+      "address": "8918 Maple St, City",
+      "contact": {
+        "phone": "160-698-2437",
+        "email": "user85@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Asthma",
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2022-11-24"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2019-11-23"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "96"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "148"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00086",
+      "name": "Jane Wilson",
+      "age": 59,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "5325 Pine St, City",
+      "contact": {
+        "phone": "276-133-8068",
+        "email": "user86@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Baker",
+          "date": "2015-10-28"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "137"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00087",
+      "name": "John Doe",
+      "age": 13,
+      "gender": "Other",
+      "blood_group": "B-",
+      "address": "3492 Oak St, City",
+      "contact": {
+        "phone": "496-145-3071",
+        "email": "user87@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2022-11-13"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2018-03-24"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2020-12-12"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "88"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "189"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00088",
+      "name": "Peggy Brown",
+      "age": 11,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "2529 Pine St, City",
+      "contact": {
+        "phone": "742-689-9267",
+        "email": "user88@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2015-11-28"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Davis",
+          "date": "2016-05-19"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "196"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "104"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00089",
+      "name": "Peggy Brown",
+      "age": 35,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "5035 Cedar St, City",
+      "contact": {
+        "phone": "638-344-4392",
+        "email": "user89@example.com"
+      },
+      "conditions": [
+        "Hypertension",
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2011-07-30"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "98"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "108"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00090",
+      "name": "Bob Miller",
+      "age": 56,
+      "gender": "Female",
+      "blood_group": "O+",
+      "address": "1998 Maple St, City",
+      "contact": {
+        "phone": "758-779-7685",
+        "email": "user90@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Latex",
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2012-10-10"
+        },
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2016-05-11"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "136"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "121"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "168"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00091",
+      "name": "Peggy Brown",
+      "age": 43,
+      "gender": "Other",
+      "blood_group": "B+",
+      "address": "6291 Cedar St, City",
+      "contact": {
+        "phone": "494-543-6754",
+        "email": "user91@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Adams",
+          "date": "2016-08-24"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2018-08-09"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "112"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "180"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00092",
+      "name": "Jane Wilson",
+      "age": 83,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "address": "8901 Cedar St, City",
+      "contact": {
+        "phone": "169-789-1749",
+        "email": "user92@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "",
+          "date": "2015-12-07"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2021-07-07"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "152"
+        },
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "170"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00093",
+      "name": "Alice Johnson",
+      "age": 95,
+      "gender": "Female",
+      "blood_group": "AB+",
+      "address": "5438 Pine St, City",
+      "contact": {
+        "phone": "465-426-3136",
+        "email": "user93@example.com"
+      },
+      "conditions": [
+        "Diabetes"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Adams",
+          "date": "2019-08-03"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "124"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "118"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00094",
+      "name": "Victor Smith",
+      "age": 7,
+      "gender": "Male",
+      "blood_group": "B-",
+      "address": "363 Cedar St, City",
+      "contact": {
+        "phone": "736-619-7067",
+        "email": "user94@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Osteoarthritis",
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Gabapentin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "",
+          "date": "2011-04-23"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "179"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00095",
+      "name": "Bob Miller",
+      "age": 76,
+      "gender": "Other",
+      "blood_group": "O-",
+      "address": "1108 Maple St, City",
+      "contact": {
+        "phone": "319-717-4243",
+        "email": "user95@example.com"
+      },
+      "conditions": [
+        "Anaphylaxis",
+        "Asthma",
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Pollen"
+      ],
+      "medications": [
+        {
+          "name": "Omeprazole",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2022-04-11"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "184"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "130"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00096",
+      "name": "Victor Smith",
+      "age": 63,
+      "gender": "Other",
+      "blood_group": "AB-",
+      "address": "1945 Cedar St, City",
+      "contact": {
+        "phone": "241-105-3812",
+        "email": "user96@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Back pain",
+          "doctor": "Dr. Smith",
+          "date": "2023-12-14"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2023-03-12"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2016-02-18"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "177"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00097",
+      "name": "Peggy Brown",
+      "age": 87,
+      "gender": "Male",
+      "blood_group": "A+",
+      "address": "3277 Cedar St, City",
+      "contact": {
+        "phone": "730-133-2748",
+        "email": "user97@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis",
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2012-09-25"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2011-12-19"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "121"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00098",
+      "name": "John Doe",
+      "age": 9,
+      "gender": "Male",
+      "blood_group": "O+",
+      "address": "9229 Cedar St, City",
+      "contact": {
+        "phone": "442-785-7094",
+        "email": "user98@example.com"
+      },
+      "conditions": [
+        "Osteoarthritis"
+      ],
+      "allergies": [
+        "Latex"
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Omeprazole",
+          "dosage": "200mg",
+          "frequency": ""
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "200mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Adams",
+          "date": "2014-11-02"
+        },
+        {
+          "reason": "Headache",
+          "doctor": "Dr. Baker",
+          "date": "2015-02-12"
+        },
+        {
+          "reason": "Routine checkup",
+          "doctor": "Dr. Smith",
+          "date": "2023-10-18"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "144"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00099",
+      "name": "Jane Wilson",
+      "age": 19,
+      "gender": "Other",
+      "blood_group": "A-",
+      "address": "151 Maple St, City",
+      "contact": {
+        "phone": "406-322-6760",
+        "email": "user99@example.com"
+      },
+      "conditions": [
+        "Diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Atorvastatin",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2015-01-15"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Weight",
+          "date": "",
+          "value": "184"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "91"
+        },
+        {
+          "test_name": "Heart Rate",
+          "date": "",
+          "value": "148"
+        }
+      ]
+    },
+    {
+      "patient_id": "PID00100",
+      "name": "Victor Smith",
+      "age": 100,
+      "gender": "Male",
+      "blood_group": "A-",
+      "address": "147 Oak St, City",
+      "contact": {
+        "phone": "501-799-9148",
+        "email": "user100@example.com"
+      },
+      "conditions": [
+        "Asthma",
+        "Osteoarthritis",
+        "Asthma"
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "100mg",
+          "frequency": ""
+        },
+        {
+          "name": "Gabapentin",
+          "dosage": "500mg",
+          "frequency": ""
+        }
+      ],
+      "visits": [
+        {
+          "reason": "Routine checkup",
+          "doctor": "",
+          "date": "2018-03-07"
+        },
+        {
+          "reason": "Follow-up",
+          "doctor": "Dr. Adams",
+          "date": "2023-05-04"
+        }
+      ],
+      "lab_reports": [
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "124"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "date": "",
+          "value": "149"
+        }
+      ]
+    }
+  ]
+}
