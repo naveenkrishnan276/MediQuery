@@ -1,5 +1,10 @@
 import logging
+import os
+import sys
 import re
+
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from config import BEDROCK_MODEL_ID
 from rag_engine.llm_loader import get_llm
 from rag_engine.prompt_builder import build_prompt
 
@@ -7,9 +12,10 @@ logger = logging.getLogger(__name__)
 
 class ResponseGenerator:
     """
-    Handles generating responses from the LLM based on prompts, and applies post-processing.
+    Handles generating responses from the LLM (AWS Bedrock) based on prompts,
+    and applies post-processing / safety guardrails.
     """
-    def __init__(self, model_id: str = "Qwen/Qwen2.5-0.5B-Instruct"):
+    def __init__(self, model_id: str = BEDROCK_MODEL_ID):
         self.llm = get_llm(model_id)
         self.pipeline = self.llm.get_pipeline()
 
